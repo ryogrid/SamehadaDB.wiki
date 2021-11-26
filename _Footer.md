@@ -1,1 +1,1 @@
-[Topへ戻る](https://github.com/OryLab/OryLabEnginnerWiki/wiki/)
+[Topへ戻る](https://github.com/ryogrid/SaitomDB/wiki/)
