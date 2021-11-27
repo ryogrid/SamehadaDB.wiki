@@ -1,3 +1,4 @@
+<pre>
 ./catalog/table_catalog_test.go:7:func TestTableCatalog(t *testing.T) {
 ./container/hash/hash_table_page_test.go:17:// func TestHashTableHeaderPage(t *testing.T) {
 ./container/hash/hash_table_page_test.go:64:// func TestHashTableBlockPage(t *testing.T) {
@@ -14,3 +15,4 @@
 ./storage/page/page_test.go:28:func TestEmptyPage(t *testing.T) {
 ./storage/page/rid_test.go:10:func TestRID(t *testing.T) {
 ./storage/table/tuple_test.go:10:func TestTuple(t *testing.T) {
+</pre>
