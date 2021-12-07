@@ -1,2 +1,2 @@
 # Class diagram of SamehadaDB (21/12/07)
-![class diagram of SamehadaDB](https://user-images.githubusercontent.com/24614/144977680-0031a6c2-3d2f-43a6-aa05-cef58cfbbdb9.png)
+![class diagram of SamehadaDB](https://user-images.githubusercontent.com/24614/145060831-1d3ec3a9-267d-4295-96e7-a2bbe824cf9c.png)
